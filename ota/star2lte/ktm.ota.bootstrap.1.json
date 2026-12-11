@@ -1,0 +1,13 @@
+{
+  "response": [
+    {
+      "datetime": 1796979944,
+      "filename": "KTM-ROM-OTA-smoke-star2lte.zip",
+      "id": "1f3bc7814c6496ce59bfe2298c58375a4c356772b5ede1052204236faa9339c1",
+      "romtype": "UNOFFICIAL",
+      "size": 1078328,
+      "url": "https://github.com/giudiceanto/ktm-rom/releases/download/ota-smoke-1/KTM-ROM-OTA-smoke-star2lte.zip",
+      "version": "20.0"
+    }
+  ]
+}
